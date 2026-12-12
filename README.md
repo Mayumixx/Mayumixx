@@ -1,6 +1,6 @@
 <div align="center">
 
-​<sub> </sub>${\textsf{\color{#512830} Ϲheck　\color{#653644} 𝗼͟𝘂͟𝘁　\color{#565450} my　\color{#8c825a} Ȧmazing　\color{#baa963} 𝓕𝐫͟𝐢͟𝐞͟𝐧͟𝐝͟𝐬　}}$</a> </summary><br>
+​<sub> </sub>${\textsf{\color{#AA004E} Ϲheck　\color{#C80F51} 𝗼͟𝘂͟𝘁　\color{#E24F5D} my　\color{#ECA783} Ȧmazing　\color{#FAD7B2} 𝓕𝐫͟𝐢͟𝐞͟𝐧͟𝐝͟𝐬　}}$</a> </summary><br>
 <br>
  ཧོ‎ ‎ ‎ <a href="https://github.com/title-town">𝓉𝒾𝓉𝓁𝑒 𝓉𝑜𝓌𝓃</a>‎  .‎  ‎<a href="https://github.com/ponytowncosplayers">𝓅𝑜𝓃𝓎𝓉𝑜𝓌𝓃𝒸𝑜𝓈𝓅𝓁𝒶𝓎𝑒𝓇𝓈</a>‎  .‎  ‎‎<a href="https://github.com/pt-hall-of-media">𝓅𝓉-𝒽𝒶𝓁𝓁-𝑜𝒻-𝓂𝑒𝒹𝒾𝒶</a>  ‎ .‎ ‎ <a href="https://github.com/ponytown-nominations">𝓅𝑜𝓃𝓎𝓉𝑜𝓌𝓃-𝓃𝑜𝓂𝒾𝓃𝒶𝓉𝒾𝑜𝓃𝓈</a> ‎ . ‎ <a href="https://github.com/cosplaytown">𝒸𝑜𝓈𝓅𝓁𝒶𝓎𝓉𝑜𝓌𝓃
 </a> ‎ . ‎ <a href="https://github.com/paw-town">𝓅𝒶𝓌-𝓉𝑜𝓌𝓃
