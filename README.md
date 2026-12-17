@@ -9,9 +9,8 @@
 ㅤㅤㅤㅤ​<sub> </sub>${\textsf{\color{#AA004E} Ϲheck　\color{#C80F51} 𝗼͟𝘂𝘁　\color{#E24F5D} ᵐʸ　\color{#ECA783} Önline　\color{#FAD7B2} 𝓚𝙞͟𝙩͟𝙩͟𝙚͟𝙣𝙨　}}$</a> </summary><br>
 <br>
 
-
-ㅤㅤㅤㅤㅤ​<a href="https://github.com/mydad-is-myhero">flynn</a> , <a href="https://github.com/iwanttoholdyourhand">amber</a> , cammy , <a href="https://github.com/heckyeah67">collin</a> , <a href="https://github.com/hoobae">harvey</a> <br>
-      ㅤ  　 ㅤㅤㅤ​<a href="https://github.com/Ghost1amy">amy</a> , <a href="https://github.com/PlanticNurii">nurii</a> , <a href="https://github.com/cupidsslaughter">mr</a> , <a href="https://github.com/sixthieves">isaac</a> , <a href="https://github.com/wishlizx">Lizzy</a> , <a href="https://github.com/fishysticks22">khai</a>
+ㅤㅤㅤ<a href="https://github.com/cupidsslaughter">mr</a>​ , <a href="https://github.com/mydad-is-myhero">flynn</a> , <a href="https://github.com/iwanttoholdyourhand">amber</a> , cammy , <a href="https://github.com/heckyeah67">collin</a> , <a href="https://github.com/hoobae">harvey</a> , <a href="https://github.com/Ghost1amy">amy</a> <br>
+      ㅤ  　 ㅤㅤㅤ<a href="https://github.com/PlanticNurii">nurii</a> , <a href="https://github.com/sixthieves">isaac</a> , <a href="https://github.com/wishlizx">Lizzy</a> , <a href="https://github.com/fishysticks22">khai</a> , <a href="https://github.com/MistNot">kat</a> , <a href="https://github.com/oldenfangs">angel</a>
 
 
 <table>
