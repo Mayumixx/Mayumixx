@@ -1,12 +1,7 @@
-<img src="https://i.postimg.cc/mgmY67tN/ezgif-com-gif-maker.gif" align=right width=500>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=25&pause=1000&color=9A0041&width=435&separator=%3C&lines=the+world+is+cruel;+therefore+i+won't+be%3CStay+close+to+people+who+feel+like+sunshine%3Cand+for+my+next+trick%2C+i'll+become+everything+i+said+i+would" alt="Typing SVG" align=left /></a>
-
-
-
-
-
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=25&pause=1000&color=9A0041&width=435&separator=%3C&lines=the+world+is+cruel;+therefore+i+won't+be%3Cstay+close+to+people+who+feel+like+sunshine%3Cand+for+my+next+trick%2C+i'll+become+everything+i+said+i+would" alt="Typing SVG" align=right /></a>
+<img src="https://komarev.com/ghpvc/?username=yvoisen&color=512830&style=flat-square&label=_哥特++ཻུ۪۪♡++.+_" align=right >
+<img src="https://i.postimg.cc/59LpxPPp/ezgif-com-gif-maker-(2).gif" width=500 align=right>
 
 
 
