@@ -1,4 +1,4 @@
-<img src="https://i.postimg.cc/mgmY67tN/ezgif-com-gif-maker.gif" align=right width=600>
+<img src="https://i.postimg.cc/mgmY67tN/ezgif-com-gif-maker.gif" align=right width=500>
 
 <table>
   <tr>
