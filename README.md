@@ -6,7 +6,7 @@
  </p>
 
 
-ㅤㅤ​<sub> </sub>${\textsf{\color{#AA004E} Ϲheck　\color{#C80F51} 𝗼͟𝘂͟𝘁　\color{#E24F5D} my　\color{#ECA783} Ȧmazing　\color{#FAD7B2} 𝓕𝐫͟𝐢͟𝐞͟𝐧͟𝐝͟𝐬　}}$</a> </summary><br>
+ㅤㅤ​<sub> </sub>${\textsf{\color{#AA004E} Ϲheck　\color{#C80F51} 𝗼͟𝘂𝘁　\color{#E24F5D} ᵐʸ　\color{#ECA783} Önline　\color{#FAD7B2} 𝓚𝙞͟𝙩͟𝙩͟𝙚͟𝙣𝙨　}}$</a> </summary><br>
 <br>
 
 
