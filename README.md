@@ -1,9 +1,10 @@
+<img src="https://64.media.tumblr.com/4fc0ffea82d8c2e65e1769ca09d33d9a/3085112ef7094156-c9/s2048x3072/3307de49bafe34d656776d62f9521325cda6c64b.pnj" width=490 align=right>
 <img src="https://i.postimg.cc/59LpxPPp/ezgif-com-gif-maker-(2).gif" width=490 align=right>
+<img src="https://64.media.tumblr.com/4fc0ffea82d8c2e65e1769ca09d33d9a/3085112ef7094156-c9/s2048x3072/3307de49bafe34d656776d62f9521325cda6c64b.pnj" width=490 align=right>
 
  <p align="left">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=30&pause=1000&color=9A0041&width=435&separator=%3C&lines=the+world+is+cruel;+therefore+i+won't+be%3Cstay+close+to+people+who+feel+like+sunshine" alt="Typing SVG" /></a>
  </p>
-
 
 ㅤㅤㅤㅤ​<sub> </sub>${\textsf{\color{#AA004E} Ϲheck　\color{#C80F51} 𝗼͟𝘂𝘁　\color{#E24F5D} ᵐʸ　\color{#ECA783} Önline　\color{#FAD7B2} 𝓚𝙞͟𝙩͟𝙩͟𝙚͟𝙣𝙨　}}$</a> </summary><br>
 <br>
@@ -26,7 +27,7 @@
 <table>
   <tr>
     <td>
-      <img src="https://i.postimg.cc/HWKs3nYK/Youmustlearntojointhedance-ezgif-com-effects.gif" align=right width="390" height="220">
+      <img src="https://i.postimg.cc/HWKs3nYK/Youmustlearntojointhedance-ezgif-com-effects.gif" align=right width="390" height="220"> <a href="https://rentry.co/vaudegoth"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.rentrytxt.yvoisen.png" width="40"/>ㅤ</a> <a href="https://yvonne.atabook.org"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.atabooktxt.yvoisen.png" width="40"/> </a>ㅤ<a href="https://pronouns.cc/@ferre"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.prncctxt.yvoisen.png" width="40"/> </a>
     </td>
   </tr>
 </table>
