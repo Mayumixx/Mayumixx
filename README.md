@@ -21,7 +21,15 @@
                   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#C80F51} serious　\color{#E24F5D} kitten　;}$$ cammy         ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#ECA783} funny　\color{#FAD7B2} kitten　;}$$<a href="https://github.com/heckyeah67">collin</a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#AA004E} cool　\color{#C80F51} kitten　;}$$<a href="https://github.com/hoobae">harvey</a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#E24F5D} gamer　\color{#ECA783} kitten　;}$$<a href="https://github.com/Ghost1amy">amy</a>
                   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#FAD7B2} carrying　\color{#AA004E} kitten　;}$$<a href="https://github.com/PlanticNurii">nurii</a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#C80F51} lovely　\color{#E24F5D} kitten　;}$$<a href="https://github.com/sixthieves">isaac</a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#ECA783} cutest　\color{#FAD7B2} kitten　;}$$<a href="https://github.com/wishlizx">lizzy</a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#AA004E} new　\color{#C80F51} born　\color{#E24F5D} kitten　;}$$<a href="https://github.com/fishysticks22">khai</a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#ECA783} frozen　\color{#FAD7B2} kitten　;}$$<a href="https://github.com/MistNot">kat </a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>$${\color{#AA004E} fluffy　\color{#C80F51} kitten　;}$$<a href="https://github.com/oldenfangs">angel</a>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub> </sub>${\textsf{\color{#AA004E} You'll　\color{#C80F51} often　\color{#E24F5D} see　\color{#ECA783} me　\color{#FAD7B2} with　}}$</a> </summary><br> : <a href="https://github.com/sixthieves">isaac</a> , <a href="https://github.com/wishlizx">lizzy</a> , <a href="https://github.com/MistNot">kat </a>
 
+<br>
+</details>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://i.postimg.cc/HWKs3nYK/Youmustlearntojointhedance-ezgif-com-effects.gif" align=right width="390" height="220">
+    </td>
+  </tr>
+</table>
+
 <a href="https://rentry.co/vaudegoth"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.rentrytxt.yvoisen.png" align=right width="75"/>ㅤ</a> <a href="https://yvonne.atabook.org"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.atabooktxt.yvoisen.png" align=right width="85"/> </a>ㅤ<a href="https://pronouns.cc/@ferre"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.prncctxt.yvoisen.png" align=right width="80"/> </a>
-
-
-
