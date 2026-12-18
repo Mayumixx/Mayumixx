@@ -23,13 +23,5 @@
 <br>
 </details>
 
-<table>
-  <tr>
-    <td>
-     <img src="https://i.postimg.cc/HWKs3nYK/Youmustlearntojointhedance-ezgif-com-effects.gif" align=left width="390" height="220">
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</a> <a href="https://usamichi.atabook.org/"><img src="https://i.postimg.cc/Vv3jtZqW/Untitled4-20261218130406-(1).png" align=right width="150"/> </a> <a href="https://usamichi.straw.page/"><img src="https://i.postimg.cc/d1NRsVDr/Untitled4-20261218130100.png" align=right width="150"/> <a href="https://guns.lol/yumiixx"><img src="https://i.postimg.cc/FFqbwzM7/Untitled4-20261218130521.png" align=right width="150"/> ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-    </td>
-  </tr>
-</table>
 
-others not done... I NEED SLEEEPPPP
+
