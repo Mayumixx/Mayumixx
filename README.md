@@ -1,7 +1,7 @@
 
 <img src="https://i.postimg.cc/59LpxPPp/ezgif-com-gif-maker-(2).gif" width=490 align=right>
 
-
+<a href="https://rentry.co/vaudegoth"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.rentrytxt.yvoisen.png" width="75"/>ㅤ</a> <a href="https://yvonne.atabook.org"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.atabooktxt.yvoisen.png" width="85"/> </a>ㅤ<a href="https://pronouns.cc/@ferre"><img src="https://file.garden/adC_TK5dkztFvB_Z/redbeige.prncctxt.yvoisen.png" width="80"/> </a>
 
 
  <p align="left">
