@@ -9,7 +9,7 @@
 <br>
 
 ㅤㅤㅤ<a href="https://github.com/cupidsslaughter">mr</a>​ , <a href="https://github.com/mydad-is-myhero">flynn</a> , <a href="https://github.com/iwanttoholdyourhand">amber</a> , cammy , <a href="https://github.com/heckyeah67">collin</a> , <a href="https://github.com/hoobae">harvey</a> , <a href="https://github.com/Ghost1amy">amy</a> <br>
-     ㅤ　　 <a href="https://github.com/PlanticNurii">nurii</a> , <a href="https://github.com/sixthieves">isaac</a> , <a href="https://github.com/wishlizx">Lizzy</a> , <a href="https://github.com/fishysticks22">khai</a> , <a href="https://github.com/MistNot">kat</a> , <a href="https://github.com/oldenfangs">angel</a> , <a href="https://github.com/99percentVngel">raryy</a> , <a href="https://github.com/spacemonzter">rick</a>
+    ㅤ　　<a href="https://github.com/PlanticNurii">nurii</a> , <a href="https://github.com/sixthieves">isaac</a> , <a href="https://github.com/wishlizx">Lizzy</a> , <a href="https://github.com/fishysticks22">khai</a> , <a href="https://github.com/MistNot">kat</a> , <a href="https://github.com/oldenfangs">angel</a> , <a href="https://github.com/99percentVngel">raryy</a> , <a href="https://github.com/spacemonzter">rick</a>
 
       
 ㅤㅤㅤ<details> <summary> <sub>ㅤㅤㅤㅤㅤㅤㅤ </sub>${\textsf{\color{#AA004E} Ϲlick　\color{#C80F51} for　\color{#E24F5D} more　\color{#ECA783} infos　}}$</a> </summary><br>
